@@ -6,9 +6,10 @@
 
 ***
 
-## Current runs
+## Mira runs
 * beta tests with HF output:
-* * f.e13.FAMIPC5CN.ne30_ne30.beta02.t[5,6,7] **STATUS** Running
+* * RCP45
+* * RCP60
 
 
 ***
